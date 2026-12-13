@@ -1,29 +1,52 @@
+# Local environments, cache, and intermediate build files
 .venv/
 .uv-cache/
 __pycache__/
 *.pyc
 paper/_build/
-
-# Local history and duplicate manuscript package
+*.aux
+*.log
+*.out
 archive/
 paper/manuscript_package.zip
+paper/presentation_script*.txt
+paper/Presentation_Outline_CN_EN.md
+*.zip
 
-# Bootstrap data and concise experiment results; report inputs are zipped.
+# Publish compact results and the exact figure-reproduction inputs only.
 outputs/**
 !outputs/**/
-!outputs/datas/*
-!outputs/models/*.json
-!outputs/metrics/*
-!outputs/**/settings/*.json
-!outputs/**/summary/*.json
-!outputs/**/summary/*.csv
-!outputs/effective_sample_size/*.json
-!outputs/effective_sample_size/*.csv
-!outputs/effective_sample_size/calibration/summary.json
-!outputs/effective_sample_size/calibration/summary.csv
+!outputs/datas/initial_samples_n2000_seed42.npz
+!outputs/datas/initial_samples_n2000_seed42.csv
+!outputs/datas/initial_samples_n2000_seed42_metadata.json
+!outputs/models/generation1_fit42_sample43_k5_model.json
+!outputs/rare_class_study/manifest.json
+!outputs/rare_class_study/progress.json
+!outputs/rare_class_study/results.csv
+!outputs/rare_class_study/results.json
+!outputs/rare_class_study/tail_per_seed.csv
+!outputs/rare_class_study/benefit_direct.png
+!outputs/rare_class_study/benefit_paired.png
+!outputs/rare_class_study/effective_ratio.png
+!outputs/rare_class_study/**/case.json
+!outputs/rare_class_study/calibration/summary.csv
+!outputs/rare_class_study/calibration/summary.json
+!outputs/rare_class_study/calibration/calibration.png
+!outputs/rare_class_study/neutral/summary.json
+!outputs/rare_class_study/neutral/survival.csv
+!outputs/rare_class_study/neutral/survival.png
+!outputs/collapse_validation/manifest.json
+!outputs/collapse_validation/survival_per_seed_0100.csv
+!outputs/collapse_validation/seed_*/generation_00[0-9][0-9].json
+!outputs/collapse_validation/seed_*/generation_0100.json
+!outputs/effective_sample_size/**/settings/experiment.json
+!outputs/effective_sample_size/calibration/settings.json
+!outputs/sampling_bias/**/settings/experiment.json
 
+# Secrets and private configuration
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+

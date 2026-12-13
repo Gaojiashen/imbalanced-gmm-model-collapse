@@ -1,0 +1,33 @@
+{
+  "replicates": 5000,
+  "null_ensembles_of_gmm_seed_count": 1000,
+  "resolution": "first observed crossing at shared evaluations",
+  "threshold": "10% of generation-1 region mass",
+  "gmm_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "rmst": [
+    {
+      "group": "rare",
+      "neutral_rmst": 182.38426,
+      "gmm_rmst": 159.30000000000013,
+      "relative_loss": 0.12656936514148687,
+      "null_mean_rmst_q025": 72.88850000000001,
+      "null_mean_rmst_q975": 343.655,
+      "monte_carlo_lower_tail_p": 0.4195804195804196
+    },
+    {
+      "group": "common",
+      "neutral_rmst": 523.6306499999998,
+      "gmm_rmst": 566.1500000000001,
+      "relative_loss": -0.08120103359113973,
+      "null_mean_rmst_q025": 455.64374999999995,
+      "null_mean_rmst_q975": 590.88625,
+      "monte_carlo_lower_tail_p": 0.8911088911088911
+    }
+  ]
+}

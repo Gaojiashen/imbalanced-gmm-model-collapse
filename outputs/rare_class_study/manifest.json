@@ -1,0 +1,56 @@
+{
+  "device": "cuda",
+  "generations": 2000,
+  "eval_every": 20,
+  "tail": 500,
+  "n_real": 200,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "synthetic_sizes": [
+    200,
+    800,
+    1800,
+    3800
+  ],
+  "lambdas": [
+    1.0,
+    0.8,
+    0.95,
+    0.9,
+    0.6,
+    0.5
+  ],
+  "calibration_sizes": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400,
+    12800
+  ],
+  "calibration_repeats": 50,
+  "overlap_power": 11,
+  "null_repeats": 5000,
+  "no_reuse": false,
+  "first_model_sha256": "ae56845b922c466ba2abb0344a598316bbbf941f00157da77d3736cd06a6923f",
+  "true_config_sha256": "efbc4905270d4348e1369d0bd906fe142b5c12c1cf76a67f3775b2eb280708af",
+  "fit": {
+    "n_components": 25,
+    "covariance_type": "full",
+    "n_init": 3,
+    "init_params": "kmeans",
+    "max_iter": 300,
+    "tol": 0.0001,
+    "reg_covar": 1e-06
+  },
+  "evaluation": "fixed stratified Sobol density overlap; numerical Gaussian region probabilities",
+  "threshold_ratio": 0.1,
+  "version": 1
+}

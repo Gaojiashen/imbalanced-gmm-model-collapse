@@ -1,0 +1,194 @@
+{
+  "mode": "fresh",
+  "n_synthetic": 3800,
+  "lambda": 0.6,
+  "seeds": [
+    {
+      "seed": 0,
+      "source": "new",
+      "groups": {
+        "overall": {
+          "density_error": 1.7284108345453462,
+          "density_overlap": 0.1357945827273268,
+          "mass_error": 0.7005022185858869,
+          "covered": 0.8976000000000001,
+          "mass": 1.0,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.014651874666749713,
+          "stable": true
+        },
+        "rare": {
+          "density_error": 2.868033596845201,
+          "density_overlap": 0.14050206246035726,
+          "mass_error": 2.1870513886660734,
+          "covered": 0.7040000000000001,
+          "mass": 0.10745234395076073,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.43016421578513614,
+          "stable": false
+        },
+        "common": {
+          "density_error": 1.6684303866973353,
+          "density_overlap": 0.1355468139042326,
+          "mass_error": 0.6222624481090074,
+          "covered": 0.946,
+          "mass": 0.8925476560492394,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.022941246831706886,
+          "stable": true
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "source": "new",
+      "groups": {
+        "overall": {
+          "density_error": 1.7309715816217497,
+          "density_overlap": 0.13451420918912507,
+          "mass_error": 0.6813695705488931,
+          "covered": 0.9007999999999999,
+          "mass": 1.0,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.005473421886882987,
+          "stable": true
+        },
+        "rare": {
+          "density_error": 2.680047773794257,
+          "density_overlap": 0.1336040998410374,
+          "mass_error": 2.0530256967671923,
+          "covered": 0.704,
+          "mass": 0.09736321327292757,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.4547620204451636,
+          "stable": false
+        },
+        "common": {
+          "density_error": 1.6810199514704842,
+          "density_overlap": 0.1345621016698515,
+          "mass_error": 0.6091768368685553,
+          "covered": 0.95,
+          "mass": 0.9026367867270726,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.032226739396984984,
+          "stable": true
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "source": "new",
+      "groups": {
+        "overall": {
+          "density_error": 1.7345856915373694,
+          "density_overlap": 0.13270715423131543,
+          "mass_error": 0.7300367062979979,
+          "covered": 0.904,
+          "mass": 1.0,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.0021951127977741357,
+          "stable": true
+        },
+        "rare": {
+          "density_error": 3.3256771060488144,
+          "density_overlap": 0.16526074428144796,
+          "mass_error": 2.7376735377244246,
+          "covered": 0.7120000000000002,
+          "mass": 0.13281049653985402,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.3793187501570267,
+          "stable": false
+        },
+        "common": {
+          "density_error": 1.6508436261466297,
+          "density_overlap": 0.13099379514623352,
+          "mass_error": 0.6243711492800891,
+          "covered": 0.9519999999999998,
+          "mass": 0.8671895034601459,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.03779072502283667,
+          "stable": true
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "source": "new",
+      "groups": {
+        "overall": {
+          "density_error": 1.7301672958740082,
+          "density_overlap": 0.13491635206299593,
+          "mass_error": 0.7169570970964746,
+          "covered": 0.8671999999999999,
+          "mass": 1.0,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.017742298701170882,
+          "stable": true
+        },
+        "rare": {
+          "density_error": 2.925579881077446,
+          "density_overlap": 0.1488622064572645,
+          "mass_error": 2.234758796963787,
+          "covered": 0.632,
+          "mass": 0.1111656893721291,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.18980473167851475,
+          "stable": true
+        },
+        "common": {
+          "density_error": 1.6672505257255261,
+          "density_overlap": 0.13418234976328783,
+          "mass_error": 0.6370724593936086,
+          "covered": 0.926,
+          "mass": 0.8888343106278708,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.0018514975731078426,
+          "stable": true
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "source": "new",
+      "groups": {
+        "overall": {
+          "density_error": 1.7293293538133587,
+          "density_overlap": 0.1353353230933205,
+          "mass_error": 0.7029216137283082,
+          "covered": 0.8944,
+          "mass": 1.0,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.008439524660590813,
+          "stable": true
+        },
+        "rare": {
+          "density_error": 2.3994352395493586,
+          "density_overlap": 0.11637752893793568,
+          "mass_error": 1.6848411315839626,
+          "covered": 0.68,
+          "mass": 0.08160986136648547,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.20830449623708872,
+          "stable": false
+        },
+        "common": {
+          "density_error": 1.6940604270247945,
+          "density_overlap": 0.136333099509304,
+          "mass_error": 0.6512414213573954,
+          "covered": 0.948,
+          "mass": 0.9183901386335147,
+          "tail_evaluations": 25,
+          "relative_half_shift": 0.0064597383885104265,
+          "stable": true
+        }
+      }
+    }
+  ],
+  "sources": [
+    "new",
+    "new",
+    "new",
+    "new",
+    "new"
+  ]
+}

@@ -1,0 +1,3 @@
+# Preserve exact bytes of the two inputs identified by SHA-256 in the manifests.
+settings/gao_unbalanced_true_gmm.json -text
+outputs/models/generation1_fit42_sample43_k5_model.json -text
